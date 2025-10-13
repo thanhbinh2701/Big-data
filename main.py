@@ -268,7 +268,8 @@ def run_stage1_finetuning(args, logger, model, preprocess, tokenized_text_prompt
 
         best_model, best_head, \
             best_records, best_logit_scale = train_ce_multitask(args, logger, loss_logger, model, classifier_head, \
-                                                                train_loader, val_loader, test_loader, dataset_classifier_head)
+                                                                train_loader, val_loader, test_loader)
+        # , dataset_classifier_head)
 
     elif args.method == 'mixup': # random mixup
         best_model, best_head, \

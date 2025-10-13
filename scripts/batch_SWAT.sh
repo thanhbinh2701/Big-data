@@ -6,9 +6,9 @@ datasets=(
     # "fgvc-aircraft" 
     # "eurosat" 
     # "dtd" 
-    # "oxford_pets" 
-    "food101" 
-    "stanford_cars" 
+    "oxford_pets" 
+    # "food101" 
+    # "stanford_cars" 
     # "imagenet"
 )
 

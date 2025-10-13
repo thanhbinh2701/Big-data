@@ -4,7 +4,7 @@
 methods=("cutmix") # SWAT uses CutMix
 
 # data_sources=("fewshot" "retrieved" "fewshot+retrieved" "fewshot+unlabeled" "fewshot+retrieved+unlabeled")
-data_sources=("fewshot+retrieved")
+data_sources=("fewshot")
 
 folder="swat_vitb32_T2T500"
 # folder="swat_vitb16"
@@ -19,11 +19,11 @@ shot_values=(16)
 # retrieval_splits=("T2T500+T2I0.25")
 retrieval_splits=("T2T500")
 
-batch_size=32
+batch_size=1
 
-epochs=50
+epochs=5
 
-model_cfg="vitb32_openclip_laion400m"
+model_cfg="vitb16_openclip_laion400m"
 # model_cfg="vitb16_openclip_laion400m"
 
 # log_mode="file"
