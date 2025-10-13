@@ -1,2 +1,2 @@
-dataset_path: D:\Big-data\oxford_pets
-retrieved_path: /scratch/group/real-fs/retrieved/
+dataset_path: "/kaggle/input/oxford-pets/oxford_pets"
+retrieved_path: "/kaggle/working/retrieved_empty"
